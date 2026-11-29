@@ -10,17 +10,6 @@
     "stop_fiyat": 175.47549418771698,
     "stop_baslangic": "2026-11-25T22:26:42.655274+00:00"
   },
-  "WLFI/USDT": {
-    "miktar": 781.5674183826053,
-    "strateji": "Major Trend Surucusu",
-    "giris_fiyat": 0.0161,
-    "giris_zamani": "2026-11-28T18:52:29.766148+00:00",
-    "maliyet": 2.5191662534454347,
-    "yon": "SHORT",
-    "kaldirac": 5.0,
-    "stop_fiyat": 0.018675999999999998,
-    "stop_baslangic": "2026-11-28T18:52:29.766148+00:00"
-  },
   "INIT/USDT": {
     "miktar": 142.74107697667068,
     "strateji": "RSI 30/60",
@@ -43,26 +32,15 @@
     "stop_fiyat": 0.022527636282829135,
     "stop_baslangic": "2026-11-28T18:52:33.545684+00:00"
   },
-  "OP/USDT": {
-    "miktar": 188.48927397091805,
-    "strateji": "SFP (likidite avi)",
-    "giris_fiyat": 0.0683,
-    "giris_zamani": "2026-11-29T00:30:38.218263+00:00",
-    "maliyet": 2.5773408232660064,
+  "NIGHT/USDT": {
+    "miktar": 182.68604637482818,
+    "strateji": "MACD",
+    "giris_fiyat": 0.05816,
+    "giris_zamani": "2026-11-29T08:39:47.252295+00:00",
+    "maliyet": 2.127131222654656,
     "yon": "LONG",
     "kaldirac": 5.0,
-    "stop_fiyat": 0.06461798615381943,
-    "stop_baslangic": "2026-11-29T00:30:38.218263+00:00"
-  },
-  "ONDO/USDT": {
-    "miktar": 45.993945094175835,
-    "strateji": "Tepe/Dip (rejim uyarlanabilir)",
-    "giris_fiyat": 0.2869,
-    "giris_zamani": "2026-11-29T00:30:39.431090+00:00",
-    "maliyet": 2.641774343847657,
-    "yon": "SHORT",
-    "kaldirac": 5.0,
-    "stop_fiyat": 0.2939780047921378,
-    "stop_baslangic": "2026-11-29T00:30:39.431090+00:00"
+    "stop_fiyat": 0.05538364314129154,
+    "stop_baslangic": "2026-11-29T08:39:47.252295+00:00"
   }
 }
