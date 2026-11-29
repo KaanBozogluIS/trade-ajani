@@ -527,3 +527,7 @@ tarih,islem,strateji,sembol,fiyat,miktar,tutar,ucret,kar_zarar,kar_zarar_yuzde,n
 2026-11-28 18:52:32,AL,Order Block,THE/USDT,0.0279,459.31816088,2.57,0.0128,,,10.94,20.88,sinyal,5.0
 2026-11-28 18:52:33,AL,RSI 30/60,INIT/USDT,0.0909,142.74107698,2.6,0.013,,,8.34,20.77,sinyal,5.0
 2026-11-28 18:52:33,AL,Major Trend Surucusu,SENT/USDT,0.0237,556.59985776,2.64,0.0132,,,5.7,21.13,sinyal,5.0
+2026-11-29 00:30:37,SAT,Kirilim-GeriCekilme-Toparlanma,PEPE/USDT,3e-06,3731792.86213518,2.44,0.0126,-0.1,-3.94,8.14,22.32,sinyal,5.0
+2026-11-29 00:30:38,AL,SFP (likidite avi),OP/USDT,0.0683,188.48927397,2.58,0.0129,,,5.56,22.31,sinyal,5.0
+2026-11-29 00:30:39,KISA_AC,Tepe/Dip (rejim uyarlanabilir),ONDO/USDT,0.2869,45.99394509,2.64,0.0132,,,2.92,22.01,sinyal,5.0
+2026-11-29 00:30:39,SAT,Order Block,THE/USDT,0.0296,459.31816088,3.32,0.0136,0.76,29.44,6.24,21.83,sinyal,5.0
