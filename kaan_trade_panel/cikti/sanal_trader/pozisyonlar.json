@@ -10,17 +10,6 @@
     "stop_fiyat": 175.47549418771698,
     "stop_baslangic": "2026-11-25T22:26:42.655274+00:00"
   },
-  "INIT/USDT": {
-    "miktar": 142.74107697667068,
-    "strateji": "RSI 30/60",
-    "giris_fiyat": 0.0909,
-    "giris_zamani": "2026-11-28T18:52:33.226776+00:00",
-    "maliyet": 2.5976304098457184,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 0.0809208394118331,
-    "stop_baslangic": "2026-11-28T18:52:33.226776+00:00"
-  },
   "SENT/USDT": {
     "miktar": 556.5998577552328,
     "strateji": "Major Trend Surucusu",
@@ -32,15 +21,70 @@
     "stop_fiyat": 0.022527636282829135,
     "stop_baslangic": "2026-11-28T18:52:33.545684+00:00"
   },
-  "NIGHT/USDT": {
-    "miktar": 182.68604637482818,
-    "strateji": "MACD",
-    "giris_fiyat": 0.05816,
-    "giris_zamani": "2026-11-29T08:39:47.252295+00:00",
-    "maliyet": 2.127131222654656,
+  "BTC/USDT": {
+    "miktar": 0.000248884868851317,
+    "strateji": "SFP (likidite avi)",
+    "giris_fiyat": 60114.94,
+    "giris_zamani": "2026-11-29T17:42:58.625575+00:00",
+    "maliyet": 2.21297391920854,
+    "yon": "LONG",
+    "kaldirac": 6.767669290424656,
+    "stop_fiyat": 59049.02018470901,
+    "stop_baslangic": "2026-11-29T17:42:58.625575+00:00"
+  },
+  "ZEC/USDT": {
+    "miktar": 0.015095552219354658,
+    "strateji": "SFP (likidite avi)",
+    "giris_fiyat": 744.46,
+    "giris_zamani": "2026-11-29T17:42:59.116863+00:00",
+    "maliyet": 2.2498568178620157,
     "yon": "LONG",
     "kaldirac": 5.0,
-    "stop_fiyat": 0.05538364314129154,
-    "stop_baslangic": "2026-11-29T08:39:47.252295+00:00"
+    "stop_fiyat": 703.9780806683269,
+    "stop_baslangic": "2026-11-29T17:42:59.116863+00:00"
+  },
+  "WLFI/USDT": {
+    "miktar": 698.120343960684,
+    "strateji": "Major Trend Surucusu",
+    "giris_fiyat": 0.0165,
+    "giris_zamani": "2026-11-29T17:42:59.610045+00:00",
+    "maliyet": 2.306103238308566,
+    "yon": "SHORT",
+    "kaldirac": 5.0,
+    "stop_fiyat": 0.018635115087337156,
+    "stop_baslangic": "2026-11-29T17:42:59.610045+00:00"
+  },
+  "NEAR/USDT": {
+    "miktar": 4.065524356006336,
+    "strateji": "RSI 30/60",
+    "giris_fiyat": 2.975,
+    "giris_zamani": "2026-11-29T17:42:59.774940+00:00",
+    "maliyet": 2.4214084002239944,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 2.8780917819077394,
+    "stop_baslangic": "2026-11-29T17:42:59.774940+00:00"
+  },
+  "LTC/USDT": {
+    "miktar": 0.3471475836020978,
+    "strateji": "SFP (likidite avi)",
+    "giris_fiyat": 44.18,
+    "giris_zamani": "2026-11-29T17:43:02.536748+00:00",
+    "maliyet": 2.52211686996659,
+    "yon": "LONG",
+    "kaldirac": 6.087082148703191,
+    "stop_fiyat": 43.30904083262135,
+    "stop_baslangic": "2026-11-29T17:43:02.536748+00:00"
+  },
+  "KORUB/USDT": {
+    "miktar": 1.2171821957025968,
+    "strateji": "MACD",
+    "giris_fiyat": 6.75,
+    "giris_zamani": "2026-11-29T17:43:03.021175+00:00",
+    "maliyet": 1.6448408050035093,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 6.553263815916094,
+    "stop_baslangic": "2026-11-29T17:43:03.021175+00:00"
   }
 }
