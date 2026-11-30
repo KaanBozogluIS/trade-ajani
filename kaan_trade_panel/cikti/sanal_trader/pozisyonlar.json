@@ -21,28 +21,6 @@
     "stop_fiyat": 0.018635115087337156,
     "stop_baslangic": "2026-11-29T17:42:59.610045+00:00"
   },
-  "BNB/USDT": {
-    "miktar": 0.028174276783372896,
-    "strateji": "Order Block",
-    "giris_fiyat": 555.1,
-    "giris_zamani": "2026-11-30T00:00:43.010707+00:00",
-    "maliyet": 2.0611031245168787,
-    "yon": "LONG",
-    "kaldirac": 7.595542431851173,
-    "stop_fiyat": 546.3301194289076,
-    "stop_baslangic": "2026-11-30T00:00:43.010707+00:00"
-  },
-  "UNI/USDT": {
-    "miktar": 2.1821445772599732,
-    "strateji": "Order Block",
-    "giris_fiyat": 4.655,
-    "giris_zamani": "2026-11-30T00:00:43.935626+00:00",
-    "maliyet": 2.0336102116406756,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 4.526896684665488,
-    "stop_baslangic": "2026-11-30T00:00:43.935626+00:00"
-  },
   "ONDO/USDT": {
     "miktar": 31.03710173218869,
     "strateji": "Tepe/Dip (rejim uyarlanabilir)",
@@ -53,17 +31,6 @@
     "kaldirac": 5.0,
     "stop_fiyat": 0.2863809630984067,
     "stop_baslangic": "2026-11-30T00:00:44.749910+00:00"
-  },
-  "TRUMP/USDT": {
-    "miktar": 13.676119785339345,
-    "strateji": "Major Trend Surucusu",
-    "giris_fiyat": 0.711,
-    "giris_zamani": "2026-11-30T00:00:45.557150+00:00",
-    "maliyet": 1.9466909243996544,
-    "yon": "SHORT",
-    "kaldirac": 5.0,
-    "stop_fiyat": 0.744664077103246,
-    "stop_baslangic": "2026-11-30T00:00:45.557150+00:00"
   },
   "SOXLB/USDT": {
     "miktar": 0.33505405499339763,
@@ -86,5 +53,38 @@
     "kaldirac": 5.0,
     "stop_fiyat": 662.688554923704,
     "stop_baslangic": "2026-11-30T07:59:30.868623+00:00"
+  },
+  "EUL/USDT": {
+    "miktar": 7.176551536058442,
+    "strateji": "Donchian 20/10",
+    "giris_fiyat": 1.245,
+    "giris_zamani": "2026-11-30T21:17:00.316679+00:00",
+    "maliyet": 1.7887500825611136,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 1.0458,
+    "stop_baslangic": "2026-11-30T21:17:00.316679+00:00"
+  },
+  "ANTB/USDT": {
+    "miktar": 0.09481490410752978,
+    "strateji": "Destek/Direnc kirilmasi",
+    "giris_fiyat": 105.69,
+    "giris_zamani": "2026-11-30T21:17:01.174153+00:00",
+    "maliyet": 2.006203646671636,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 101.07000620971765,
+    "stop_baslangic": "2026-11-30T21:17:01.174153+00:00"
+  },
+  "SNDKB/USDT": {
+    "miktar": 0.08307006076696889,
+    "strateji": "MA kesisme 20/100",
+    "giris_fiyat": 89.77,
+    "giris_zamani": "2026-11-30T21:17:02.901094+00:00",
+    "maliyet": 1.4929328038139733,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 86.1109780105295,
+    "stop_baslangic": "2026-11-30T21:17:02.901094+00:00"
   }
 }
