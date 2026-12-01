@@ -10,28 +10,6 @@
     "stop_fiyat": 175.47549418771698,
     "stop_baslangic": "2026-11-25T22:26:42.655274+00:00"
   },
-  "WLFI/USDT": {
-    "miktar": 698.120343960684,
-    "strateji": "Major Trend Surucusu",
-    "giris_fiyat": 0.0165,
-    "giris_zamani": "2026-11-29T17:42:59.610045+00:00",
-    "maliyet": 2.306103238308566,
-    "yon": "SHORT",
-    "kaldirac": 5.0,
-    "stop_fiyat": 0.018635115087337156,
-    "stop_baslangic": "2026-11-29T17:42:59.610045+00:00"
-  },
-  "ONDO/USDT": {
-    "miktar": 31.03710173218869,
-    "strateji": "Tepe/Dip (rejim uyarlanabilir)",
-    "giris_fiyat": 0.278,
-    "giris_zamani": "2026-11-30T00:00:44.749910+00:00",
-    "maliyet": 1.7273902465562476,
-    "yon": "SHORT",
-    "kaldirac": 5.0,
-    "stop_fiyat": 0.2863809630984067,
-    "stop_baslangic": "2026-11-30T00:00:44.749910+00:00"
-  },
   "SOXLB/USDT": {
     "miktar": 0.33505405499339763,
     "strateji": "Donchian 55/20",
@@ -54,28 +32,6 @@
     "stop_fiyat": 662.688554923704,
     "stop_baslangic": "2026-11-30T07:59:30.868623+00:00"
   },
-  "EUL/USDT": {
-    "miktar": 7.176551536058442,
-    "strateji": "Donchian 20/10",
-    "giris_fiyat": 1.245,
-    "giris_zamani": "2026-11-30T21:17:00.316679+00:00",
-    "maliyet": 1.7887500825611136,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 1.0458,
-    "stop_baslangic": "2026-11-30T21:17:00.316679+00:00"
-  },
-  "ANTB/USDT": {
-    "miktar": 0.09481490410752978,
-    "strateji": "Destek/Direnc kirilmasi",
-    "giris_fiyat": 105.69,
-    "giris_zamani": "2026-11-30T21:17:01.174153+00:00",
-    "maliyet": 2.006203646671636,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 101.07000620971765,
-    "stop_baslangic": "2026-11-30T21:17:01.174153+00:00"
-  },
   "SNDKB/USDT": {
     "miktar": 0.08307006076696889,
     "strateji": "MA kesisme 20/100",
@@ -86,5 +42,38 @@
     "kaldirac": 5.0,
     "stop_fiyat": 86.1109780105295,
     "stop_baslangic": "2026-11-30T21:17:02.901094+00:00"
+  },
+  "WBTC/USDT": {
+    "miktar": 0.0002604991374652675,
+    "strateji": "Kirilim-GeriCekilme-Toparlanma",
+    "giris_fiyat": 61153.06,
+    "giris_zamani": "2026-12-01T10:44:58.882850+00:00",
+    "maliyet": 2.380385175279799,
+    "yon": "LONG",
+    "kaldirac": 6.699027457661923,
+    "stop_fiyat": 60057.62230454663,
+    "stop_baslangic": "2026-12-01T10:44:58.882850+00:00"
+  },
+  "PUMP/USDT": {
+    "miktar": 3585.9030676761054,
+    "strateji": "MA kesisme 50/200",
+    "giris_fiyat": 0.002942,
+    "giris_zamani": "2026-12-01T10:45:00.388342+00:00",
+    "maliyet": 2.1120574224430633,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 0.0028299752843599993,
+    "stop_baslangic": "2026-12-01T10:45:00.388342+00:00"
+  },
+  "XAUT/USDT": {
+    "miktar": 0.006083038531772794,
+    "strateji": "SMA trend 200",
+    "giris_fiyat": 3642.0,
+    "giris_zamani": "2026-12-01T10:45:03.516321+00:00",
+    "maliyet": 2.2176602935652165,
+    "yon": "LONG",
+    "kaldirac": 10.0,
+    "stop_fiyat": 3609.2745652868757,
+    "stop_baslangic": "2026-12-01T10:45:03.516321+00:00"
   }
 }
