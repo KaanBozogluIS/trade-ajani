@@ -21,28 +21,6 @@
     "stop_fiyat": 161.01674489470847,
     "stop_baslangic": "2026-12-03T11:22:02.705682+00:00"
   },
-  "ANTB/USDT": {
-    "miktar": 0.09653268046355033,
-    "strateji": "SMA trend 100",
-    "giris_fiyat": 116.19,
-    "giris_zamani": "2026-12-03T11:22:03.865577+00:00",
-    "maliyet": 2.245471900512495,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 111.83851464748315,
-    "stop_baslangic": "2026-12-03T11:22:03.865577+00:00"
-  },
-  "SOXLB/USDT": {
-    "miktar": 0.2078686281187612,
-    "strateji": "Donchian 55/20",
-    "giris_fiyat": 41.26,
-    "giris_zamani": "2026-12-04T07:49:46.592416+00:00",
-    "maliyet": 1.7170489682042214,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 37.618241661881605,
-    "stop_baslangic": "2026-12-04T07:49:46.592416+00:00"
-  },
   "CRCLB/USDT": {
     "miktar": 0.20515484143917387,
     "strateji": "RSI 20/50",
