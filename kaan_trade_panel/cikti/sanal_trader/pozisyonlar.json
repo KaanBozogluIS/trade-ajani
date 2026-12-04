@@ -1,26 +1,4 @@
 {
-  "SUI/USDT": {
-    "miktar": 16.346802529956687,
-    "strateji": "RSI 30/60",
-    "giris_fiyat": 0.6132,
-    "giris_zamani": "2026-12-03T11:22:02.204331+00:00",
-    "maliyet": 2.0067786409148027,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 0.5911213134574655,
-    "stop_baslangic": "2026-12-03T11:22:02.204331+00:00"
-  },
-  "TAO/USDT": {
-    "miktar": 0.06101576862076889,
-    "strateji": "RSI 30/60",
-    "giris_fiyat": 168.0,
-    "giris_zamani": "2026-12-03T11:22:02.705682+00:00",
-    "maliyet": 2.0521820076655004,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 161.01674489470847,
-    "stop_baslangic": "2026-12-03T11:22:02.705682+00:00"
-  },
   "CRCLB/USDT": {
     "miktar": 0.20515484143917387,
     "strateji": "RSI 20/50",
