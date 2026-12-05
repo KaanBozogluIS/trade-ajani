@@ -1,15 +1,4 @@
 {
-  "CRCLB/USDT": {
-    "miktar": 0.20515484143917387,
-    "strateji": "RSI 20/50",
-    "giris_fiyat": 44.84,
-    "giris_zamani": "2026-12-04T07:49:49.821836+00:00",
-    "maliyet": 1.841670288314826,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 42.928248478066486,
-    "stop_baslangic": "2026-12-04T07:49:49.821836+00:00"
-  },
   "WLFI/USDT": {
     "miktar": 902.7196490316995,
     "strateji": "Major Trend Surucusu",
