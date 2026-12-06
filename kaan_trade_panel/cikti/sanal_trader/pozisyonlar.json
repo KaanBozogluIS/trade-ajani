@@ -32,17 +32,6 @@
     "stop_fiyat": 0.1190282330400891,
     "stop_baslangic": "2026-12-06T17:00:33.592315+00:00"
   },
-  "AAVE/USDT": {
-    "miktar": 0.08535010506565596,
-    "strateji": "Fair Value Gap",
-    "giris_fiyat": 84.12,
-    "giris_zamani": "2026-12-06T17:00:35.307900+00:00",
-    "maliyet": 1.437367535159756,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 80.58358250817612,
-    "stop_baslangic": "2026-12-06T17:00:35.307900+00:00"
-  },
   "XAUT/USDT": {
     "miktar": 0.003863381442856013,
     "strateji": "Kirilim-GeriCekilme-Toparlanma",
