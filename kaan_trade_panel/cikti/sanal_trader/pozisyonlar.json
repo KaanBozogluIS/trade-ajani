@@ -9,5 +9,49 @@
     "kaldirac": 5.0,
     "stop_fiyat": 0.011916680028768702,
     "stop_baslangic": "2026-12-04T07:49:50.505765+00:00"
+  },
+  "ZEC/USDT": {
+    "miktar": 0.008286395516586921,
+    "strateji": "SFP (likidite avi)",
+    "giris_fiyat": 850.77,
+    "giris_zamani": "2026-12-06T17:00:32.635617+00:00",
+    "maliyet": 1.4113747174467777,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 792.6939236889037,
+    "stop_baslangic": "2026-12-06T17:00:32.635617+00:00"
+  },
+  "ALGO/USDT": {
+    "miktar": 54.098669606243355,
+    "strateji": "MA kesisme 20/100",
+    "giris_fiyat": 0.1314,
+    "giris_zamani": "2026-12-06T17:00:33.592315+00:00",
+    "maliyet": 1.4231361734255008,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 0.1190282330400891,
+    "stop_baslangic": "2026-12-06T17:00:33.592315+00:00"
+  },
+  "AAVE/USDT": {
+    "miktar": 0.08535010506565596,
+    "strateji": "Fair Value Gap",
+    "giris_fiyat": 84.12,
+    "giris_zamani": "2026-12-06T17:00:35.307900+00:00",
+    "maliyet": 1.437367535159756,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 80.58358250817612,
+    "stop_baslangic": "2026-12-06T17:00:35.307900+00:00"
+  },
+  "XAUT/USDT": {
+    "miktar": 0.003863381442856013,
+    "strateji": "Kirilim-GeriCekilme-Toparlanma",
+    "giris_fiyat": 3763.23,
+    "giris_zamani": "2026-12-06T17:00:35.420103+00:00",
+    "maliyet": 1.4553346293492528,
+    "yon": "LONG",
+    "kaldirac": 10.0,
+    "stop_fiyat": 3723.4189786307015,
+    "stop_baslangic": "2026-12-06T17:00:35.420103+00:00"
   }
 }
