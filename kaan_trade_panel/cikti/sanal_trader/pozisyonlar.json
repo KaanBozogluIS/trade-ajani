@@ -10,15 +10,15 @@
     "stop_fiyat": 0.011916680028768702,
     "stop_baslangic": "2026-12-04T07:49:50.505765+00:00"
   },
-  "NVDAB/USDT": {
-    "miktar": 0.048910501943887796,
-    "strateji": "Order Block",
-    "giris_fiyat": 130.85,
-    "giris_zamani": "2026-12-07T21:46:37.282545+00:00",
-    "maliyet": 1.2812691049765201,
+  "XAUT/USDT": {
+    "miktar": 0.0031604220900608706,
+    "strateji": "Kirilim-GeriCekilme-Toparlanma",
+    "giris_fiyat": 3767.72,
+    "giris_zamani": "2026-12-08T07:36:48.808535+00:00",
+    "maliyet": 1.191950502218633,
     "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 127.11200414731816,
-    "stop_baslangic": "2026-12-07T21:46:37.282545+00:00"
+    "kaldirac": 10.0,
+    "stop_fiyat": 3731.0779851919237,
+    "stop_baslangic": "2026-12-08T07:36:48.808535+00:00"
   }
 }
