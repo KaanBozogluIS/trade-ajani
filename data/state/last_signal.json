@@ -1,102 +1,102 @@
 {
   "binance:SEIUSDT:1h:altcoin_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 22:00:00+00:00",
-    "price": 0.03152
+    "time": "2026-12-09 06:00:00+00:00",
+    "price": 0.03066
   },
   "binance:SHIBUSDT:1h:altcoin_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 22:00:00+00:00",
-    "price": 3.3e-06
+    "time": "2026-12-09 06:00:00+00:00",
+    "price": 3.28e-06
   },
   "binance:FETUSDT:1h:altcoin_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 22:00:00+00:00",
-    "price": 0.089
+    "time": "2026-12-09 06:00:00+00:00",
+    "price": 0.078
   },
   "binance:BNBUSDT:4h:major_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 16:00:00+00:00",
-    "price": 446.95
+    "time": "2026-12-09 00:00:00+00:00",
+    "price": 444.6
   },
   "binance:SOLUSDT:4h:major_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 16:00:00+00:00",
-    "price": 60.02
+    "time": "2026-12-09 00:00:00+00:00",
+    "price": 59.58
   },
   "binance:ETHUSDT:4h:major_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 16:00:00+00:00",
-    "price": 1435.09
+    "time": "2026-12-09 00:00:00+00:00",
+    "price": 1422.28
   },
   "binance:ZECUSDT:1h:ema_cross": {
     "signal": -1,
-    "time": "2026-12-08 22:00:00+00:00",
-    "price": 769.27
+    "time": "2026-12-09 06:00:00+00:00",
+    "price": 757.4
   },
   "binance:BTCUSDT:1d:ict_swing": {
     "signal": -1,
-    "time": "2026-12-07 00:00:00+00:00",
-    "price": 47428.06
+    "time": "2026-12-08 00:00:00+00:00",
+    "price": 47328.08
   },
   "binance:TUSDT:1h:tepe_dip_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 22:00:00+00:00",
+    "time": "2026-12-09 06:00:00+00:00",
     "price": 0.00315
   },
   "binance:DOTUSDT:1h:tepe_dip_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 22:00:00+00:00",
-    "price": 0.528
+    "time": "2026-12-09 06:00:00+00:00",
+    "price": 0.513
   },
   "binance:UNIUSDT:1h:tepe_dip_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 22:00:00+00:00",
-    "price": 3.87
+    "time": "2026-12-09 06:00:00+00:00",
+    "price": 3.788
   },
   "binance:FETUSDT:1h:tepe_dip_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 22:00:00+00:00",
-    "price": 0.089
+    "time": "2026-12-09 06:00:00+00:00",
+    "price": 0.078
   },
   "binance:LINKUSDT:1h:tepe_dip_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 22:00:00+00:00",
-    "price": 7.324
+    "time": "2026-12-09 06:00:00+00:00",
+    "price": 7.159
   },
   "binance:PEPEUSDT:1h:tepe_dip_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 22:00:00+00:00",
-    "price": 3.73e-06
+    "time": "2026-12-09 06:00:00+00:00",
+    "price": 3.67e-06
   },
   "binance:SANDUSDT:1h:hacim_uyumsuzlugu_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 22:00:00+00:00",
-    "price": 0.02895
+    "time": "2026-12-09 06:00:00+00:00",
+    "price": 0.02835
   },
   "binance:BONKUSDT:1h:hacim_uyumsuzlugu_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 22:00:00+00:00",
-    "price": 1.9e-06
+    "time": "2026-12-09 06:00:00+00:00",
+    "price": 1.89e-06
   },
   "binance:ETHUSDT:1h:hacim_uyumsuzlugu_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 22:00:00+00:00",
-    "price": 1435.03
+    "time": "2026-12-09 06:00:00+00:00",
+    "price": 1417.02
   },
   "binance:BNBUSDT:1h:hacim_uyumsuzlugu_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 22:00:00+00:00",
-    "price": 448.7
+    "time": "2026-12-09 06:00:00+00:00",
+    "price": 445.75
   },
   "binance:ONGUSDT:1h:hacim_uyumsuzlugu_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 22:00:00+00:00",
-    "price": 0.0474
+    "time": "2026-12-09 06:00:00+00:00",
+    "price": 0.04739
   },
   "binance:DOTUSDT:1h:hacim_uyumsuzlugu_stratejisi": {
     "signal": 0,
-    "time": "2026-12-08 22:00:00+00:00",
-    "price": 0.528
+    "time": "2026-12-09 06:00:00+00:00",
+    "price": 0.513
   }
 }
