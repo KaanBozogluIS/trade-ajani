@@ -21,37 +21,37 @@
     "stop_fiyat": 2.465881027031398,
     "stop_baslangic": "2026-12-11T03:19:20.495349+00:00"
   },
-  "SHELL/USDT": {
-    "miktar": 223.56666597925167,
-    "strateji": "Destek/Direnc kirilmasi",
-    "giris_fiyat": 0.03748,
-    "giris_zamani": "2026-12-11T03:19:22.361414+00:00",
-    "maliyet": 1.6775332614419125,
+  "BTC/USDT": {
+    "miktar": 0.00015914436458748534,
+    "strateji": "Order Block",
+    "giris_fiyat": 46649.71,
+    "giris_zamani": "2026-12-11T20:44:44.567946+00:00",
+    "maliyet": 1.4862939852133055,
     "yon": "LONG",
     "kaldirac": 5.0,
-    "stop_fiyat": 0.0329195075484998,
-    "stop_baslangic": "2026-12-11T03:19:22.361414+00:00"
+    "stop_fiyat": 45386.042782761506,
+    "stop_baslangic": "2026-12-11T20:44:44.567946+00:00"
   },
-  "PAXG/USDT": {
-    "miktar": 0.004003535130488433,
-    "strateji": "Hacim-Fiyat Uyumsuzlugu",
-    "giris_fiyat": 3634.66,
-    "giris_zamani": "2026-12-11T03:19:24.818594+00:00",
-    "maliyet": 1.5113082476987907,
+  "BNB/USDT": {
+    "miktar": 0.017162019435146534,
+    "strateji": "Major Trend Surucusu",
+    "giris_fiyat": 443.4,
+    "giris_zamani": "2026-12-11T20:44:45.591457+00:00",
+    "maliyet": 1.5234513348436383,
     "yon": "SHORT",
-    "kaldirac": 9.638043777378096,
-    "stop_fiyat": 3679.913913561145,
-    "stop_baslangic": "2026-12-11T03:19:24.818594+00:00"
+    "kaldirac": 5.0,
+    "stop_fiyat": 455.735238044689,
+    "stop_baslangic": "2026-12-11T20:44:45.591457+00:00"
   },
-  "INIT/USDT": {
-    "miktar": 54.009860020241966,
-    "strateji": "RSI 30/60",
-    "giris_fiyat": 0.1421,
-    "giris_zamani": "2026-12-11T03:19:24.973871+00:00",
-    "maliyet": 1.5364967184937706,
+  "AT/USDT": {
+    "miktar": 53.44562801619513,
+    "strateji": "Major Trend Surucusu",
+    "giris_fiyat": 0.1495,
+    "giris_zamani": "2026-12-11T20:44:45.930429+00:00",
+    "maliyet": 1.5996239015858202,
     "yon": "LONG",
     "kaldirac": 5.0,
-    "stop_fiyat": 0.1290970250091859,
-    "stop_baslangic": "2026-12-11T03:19:24.973871+00:00"
+    "stop_fiyat": 0.12558,
+    "stop_baslangic": "2026-12-11T20:44:45.930429+00:00"
   }
 }
