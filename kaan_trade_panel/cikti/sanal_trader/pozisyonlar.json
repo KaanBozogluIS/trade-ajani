@@ -1,15 +1,4 @@
 {
-  "TRX/USDT": {
-    "miktar": 76.23651482188575,
-    "strateji": "Major Trend Surucusu",
-    "giris_fiyat": 0.2714,
-    "giris_zamani": "2026-12-09T20:40:06.176161+00:00",
-    "maliyet": 2.0711301424083874,
-    "yon": "LONG",
-    "kaldirac": 10.0,
-    "stop_fiyat": 0.269188613837573,
-    "stop_baslangic": "2026-12-09T20:40:06.176161+00:00"
-  },
   "LTC/USDT": {
     "miktar": 0.24196655633385872,
     "strateji": "Major Trend Surucusu",
@@ -21,26 +10,48 @@
     "stop_fiyat": 34.73175074207938,
     "stop_baslangic": "2026-12-10T09:27:13.916298+00:00"
   },
-  "MUB/USDT": {
-    "miktar": 0.01103565820245866,
-    "strateji": "Donchian 55/20",
-    "giris_fiyat": 717.18,
-    "giris_zamani": "2026-12-10T09:27:14.350376+00:00",
-    "maliyet": 1.5844951650929533,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 694.5895706414772,
-    "stop_baslangic": "2026-12-10T09:27:14.350376+00:00"
-  },
-  "SOXSB/USDT": {
-    "miktar": 0.15612693131124403,
+  "NEAR/USDT": {
+    "miktar": 3.102192456563776,
     "strateji": "RSI 30/60",
-    "giris_fiyat": 51.2,
-    "giris_zamani": "2026-12-10T09:27:14.459242+00:00",
-    "maliyet": 1.6003401167438827,
+    "giris_fiyat": 2.609,
+    "giris_zamani": "2026-12-11T03:19:20.495349+00:00",
+    "maliyet": 1.6203443682031813,
     "yon": "LONG",
     "kaldirac": 5.0,
-    "stop_fiyat": 47.31402313403219,
-    "stop_baslangic": "2026-12-10T09:27:14.459242+00:00"
+    "stop_fiyat": 2.465881027031398,
+    "stop_baslangic": "2026-12-11T03:19:20.495349+00:00"
+  },
+  "SHELL/USDT": {
+    "miktar": 223.56666597925167,
+    "strateji": "Destek/Direnc kirilmasi",
+    "giris_fiyat": 0.03748,
+    "giris_zamani": "2026-12-11T03:19:22.361414+00:00",
+    "maliyet": 1.6775332614419125,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 0.0329195075484998,
+    "stop_baslangic": "2026-12-11T03:19:22.361414+00:00"
+  },
+  "PAXG/USDT": {
+    "miktar": 0.004003535130488433,
+    "strateji": "Hacim-Fiyat Uyumsuzlugu",
+    "giris_fiyat": 3634.66,
+    "giris_zamani": "2026-12-11T03:19:24.818594+00:00",
+    "maliyet": 1.5113082476987907,
+    "yon": "SHORT",
+    "kaldirac": 9.638043777378096,
+    "stop_fiyat": 3679.913913561145,
+    "stop_baslangic": "2026-12-11T03:19:24.818594+00:00"
+  },
+  "INIT/USDT": {
+    "miktar": 54.009860020241966,
+    "strateji": "RSI 30/60",
+    "giris_fiyat": 0.1421,
+    "giris_zamani": "2026-12-11T03:19:24.973871+00:00",
+    "maliyet": 1.5364967184937706,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 0.1290970250091859,
+    "stop_baslangic": "2026-12-11T03:19:24.973871+00:00"
   }
 }
