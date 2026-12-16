@@ -21,48 +21,37 @@
     "stop_fiyat": 0.11566799999999999,
     "stop_baslangic": "2026-12-16T01:03:27.672368+00:00"
   },
-  "XRP/USDT": {
-    "miktar": 11.959560849706389,
+  "ZEC/USDT": {
+    "miktar": 0.009461506140719963,
     "strateji": "SFP (likidite avi)",
-    "giris_fiyat": 0.7367,
-    "giris_zamani": "2026-12-16T12:19:28.665721+00:00",
-    "maliyet": 1.4255252077033629,
+    "giris_fiyat": 632.58,
+    "giris_zamani": "2026-12-16T21:40:39.681909+00:00",
+    "maliyet": 1.1982301410403673,
     "yon": "LONG",
-    "kaldirac": 6.186791968479741,
-    "stop_fiyat": 0.7224108497505011,
-    "stop_baslangic": "2026-12-16T12:19:28.665721+00:00"
+    "kaldirac": 5.0,
+    "stop_fiyat": 606.5748826726937,
+    "stop_baslangic": "2026-12-16T21:40:39.681909+00:00"
   },
-  "LTC/USDT": {
-    "miktar": 0.13801822210208808,
+  "EDEN/USDT": {
+    "miktar": 100.59846217501237,
     "strateji": "Major Trend Surucusu",
-    "giris_fiyat": 41.1,
-    "giris_zamani": "2026-12-16T12:19:30.756256+00:00",
-    "maliyet": 1.1356454311102744,
-    "yon": "LONG",
+    "giris_fiyat": 0.06041,
+    "giris_zamani": "2026-12-16T21:40:41.433627+00:00",
+    "maliyet": 1.216647267265765,
+    "yon": "SHORT",
     "kaldirac": 5.0,
-    "stop_fiyat": 39.637238846723626,
-    "stop_baslangic": "2026-12-16T12:19:30.756256+00:00"
+    "stop_fiyat": 0.07007559999999999,
+    "stop_baslangic": "2026-12-16T21:40:41.433627+00:00"
   },
-  "FRAX/USDT": {
-    "miktar": 17.383340768767457,
-    "strateji": "MACD",
-    "giris_fiyat": 0.3304,
-    "giris_zamani": "2026-12-16T12:19:31.554736+00:00",
-    "maliyet": 1.149840998999153,
+  "SOXSB/USDT": {
+    "miktar": 0.13403706745461919,
+    "strateji": "RSI 30/60",
+    "giris_fiyat": 43.88,
+    "giris_zamani": "2026-12-16T21:40:43.006484+00:00",
+    "maliyet": 1.1774867907725106,
     "yon": "LONG",
     "kaldirac": 5.0,
-    "stop_fiyat": 0.277536,
-    "stop_baslangic": "2026-12-16T12:19:31.554736+00:00"
-  },
-  "WLD/USDT": {
-    "miktar": 31.30927642449034,
-    "strateji": "Tepe/Dip (rejim uyarlanabilir)",
-    "giris_fiyat": 0.1865,
-    "giris_zamani": "2026-12-16T12:19:33.160007+00:00",
-    "maliyet": 1.1690050156491387,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 0.18065633118637472,
-    "stop_baslangic": "2026-12-16T12:19:33.160007+00:00"
+    "stop_fiyat": 39.31835434809545,
+    "stop_baslangic": "2026-12-16T21:40:43.006484+00:00"
   }
 }
