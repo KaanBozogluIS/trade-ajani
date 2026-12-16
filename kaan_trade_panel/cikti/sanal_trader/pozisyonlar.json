@@ -1,15 +1,4 @@
 {
-  "TRX/USDT": {
-    "miktar": 47.76620731927116,
-    "strateji": "Major Trend Surucusu",
-    "giris_fiyat": 0.2774,
-    "giris_zamani": "2026-12-14T07:43:42.501292+00:00",
-    "maliyet": 1.3263609519885704,
-    "yon": "LONG",
-    "kaldirac": 10.0,
-    "stop_fiyat": 0.27564488850826085,
-    "stop_baslangic": "2026-12-14T07:43:42.501292+00:00"
-  },
   "ANTB/USDT": {
     "miktar": 0.07102981177721056,
     "strateji": "Momentum 90",
@@ -21,26 +10,37 @@
     "stop_fiyat": 119.58024370841876,
     "stop_baslangic": "2026-12-15T04:57:52.780533+00:00"
   },
-  "MSTRB/USDT": {
-    "miktar": 0.15890604195636393,
+  "EDEN/USDT": {
+    "miktar": 114.2878777381218,
     "strateji": "Major Trend Surucusu",
-    "giris_fiyat": 57.5,
-    "giris_zamani": "2026-12-15T04:57:54.014994+00:00",
-    "maliyet": 1.8292487312294146,
+    "giris_fiyat": 0.05706,
+    "giris_zamani": "2026-12-16T01:03:25.009925+00:00",
+    "maliyet": 1.305558819567013,
     "yon": "SHORT",
     "kaldirac": 5.0,
-    "stop_fiyat": 59.57183179203232,
-    "stop_baslangic": "2026-12-15T04:57:54.014994+00:00"
+    "stop_fiyat": 0.0661896,
+    "stop_baslangic": "2026-12-16T01:03:25.009925+00:00"
   },
-  "SPCXB/USDT": {
-    "miktar": 0.11910445394128136,
-    "strateji": "Hacim-Fiyat Uyumsuzlugu",
-    "giris_fiyat": 146.27,
-    "giris_zamani": "2026-12-15T04:57:54.155095+00:00",
-    "maliyet": 1.9207111677908855,
+  "NVDAB/USDT": {
+    "miktar": 0.061478499879727797,
+    "strateji": "Major Trend Surucusu",
+    "giris_fiyat": 117.91,
+    "giris_zamani": "2026-12-16T01:03:25.170988+00:00",
+    "maliyet": 1.3273181332264632,
     "yon": "SHORT",
-    "kaldirac": 9.079369984282389,
-    "stop_fiyat": 148.2032178367426,
-    "stop_baslangic": "2026-12-15T04:57:54.155095+00:00"
+    "kaldirac": 5.466802513491768,
+    "stop_fiyat": 120.49820397573913,
+    "stop_baslangic": "2026-12-16T01:03:25.170988+00:00"
+  },
+  "ARK/USDT": {
+    "miktar": 51.071830244516526,
+    "strateji": "Destek/Direnc kirilmasi",
+    "giris_fiyat": 0.1377,
+    "giris_zamani": "2026-12-16T01:03:27.672368+00:00",
+    "maliyet": 1.40792613106505,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 0.11566799999999999,
+    "stop_baslangic": "2026-12-16T01:03:27.672368+00:00"
   }
 }
