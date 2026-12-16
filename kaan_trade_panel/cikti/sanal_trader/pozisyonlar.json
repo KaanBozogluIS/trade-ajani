@@ -10,28 +10,6 @@
     "stop_fiyat": 119.58024370841876,
     "stop_baslangic": "2026-12-15T04:57:52.780533+00:00"
   },
-  "EDEN/USDT": {
-    "miktar": 114.2878777381218,
-    "strateji": "Major Trend Surucusu",
-    "giris_fiyat": 0.05706,
-    "giris_zamani": "2026-12-16T01:03:25.009925+00:00",
-    "maliyet": 1.305558819567013,
-    "yon": "SHORT",
-    "kaldirac": 5.0,
-    "stop_fiyat": 0.0661896,
-    "stop_baslangic": "2026-12-16T01:03:25.009925+00:00"
-  },
-  "NVDAB/USDT": {
-    "miktar": 0.061478499879727797,
-    "strateji": "Major Trend Surucusu",
-    "giris_fiyat": 117.91,
-    "giris_zamani": "2026-12-16T01:03:25.170988+00:00",
-    "maliyet": 1.3273181332264632,
-    "yon": "SHORT",
-    "kaldirac": 5.466802513491768,
-    "stop_fiyat": 120.49820397573913,
-    "stop_baslangic": "2026-12-16T01:03:25.170988+00:00"
-  },
   "ARK/USDT": {
     "miktar": 51.071830244516526,
     "strateji": "Destek/Direnc kirilmasi",
@@ -42,5 +20,49 @@
     "kaldirac": 5.0,
     "stop_fiyat": 0.11566799999999999,
     "stop_baslangic": "2026-12-16T01:03:27.672368+00:00"
+  },
+  "XRP/USDT": {
+    "miktar": 11.959560849706389,
+    "strateji": "SFP (likidite avi)",
+    "giris_fiyat": 0.7367,
+    "giris_zamani": "2026-12-16T12:19:28.665721+00:00",
+    "maliyet": 1.4255252077033629,
+    "yon": "LONG",
+    "kaldirac": 6.186791968479741,
+    "stop_fiyat": 0.7224108497505011,
+    "stop_baslangic": "2026-12-16T12:19:28.665721+00:00"
+  },
+  "LTC/USDT": {
+    "miktar": 0.13801822210208808,
+    "strateji": "Major Trend Surucusu",
+    "giris_fiyat": 41.1,
+    "giris_zamani": "2026-12-16T12:19:30.756256+00:00",
+    "maliyet": 1.1356454311102744,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 39.637238846723626,
+    "stop_baslangic": "2026-12-16T12:19:30.756256+00:00"
+  },
+  "FRAX/USDT": {
+    "miktar": 17.383340768767457,
+    "strateji": "MACD",
+    "giris_fiyat": 0.3304,
+    "giris_zamani": "2026-12-16T12:19:31.554736+00:00",
+    "maliyet": 1.149840998999153,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 0.277536,
+    "stop_baslangic": "2026-12-16T12:19:31.554736+00:00"
+  },
+  "WLD/USDT": {
+    "miktar": 31.30927642449034,
+    "strateji": "Tepe/Dip (rejim uyarlanabilir)",
+    "giris_fiyat": 0.1865,
+    "giris_zamani": "2026-12-16T12:19:33.160007+00:00",
+    "maliyet": 1.1690050156491387,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 0.18065633118637472,
+    "stop_baslangic": "2026-12-16T12:19:33.160007+00:00"
   }
 }
