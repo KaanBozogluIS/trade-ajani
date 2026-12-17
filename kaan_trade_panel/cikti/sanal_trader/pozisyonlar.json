@@ -20,27 +20,5 @@
     "kaldirac": 5.0,
     "stop_fiyat": 0.11566799999999999,
     "stop_baslangic": "2026-12-16T01:03:27.672368+00:00"
-  },
-  "EDEN/USDT": {
-    "miktar": 100.59846217501237,
-    "strateji": "Major Trend Surucusu",
-    "giris_fiyat": 0.06041,
-    "giris_zamani": "2026-12-16T21:40:41.433627+00:00",
-    "maliyet": 1.216647267265765,
-    "yon": "SHORT",
-    "kaldirac": 5.0,
-    "stop_fiyat": 0.07007559999999999,
-    "stop_baslangic": "2026-12-16T21:40:41.433627+00:00"
-  },
-  "SOXSB/USDT": {
-    "miktar": 0.13403706745461919,
-    "strateji": "RSI 30/60",
-    "giris_fiyat": 43.88,
-    "giris_zamani": "2026-12-16T21:40:43.006484+00:00",
-    "maliyet": 1.1774867907725106,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 39.31835434809545,
-    "stop_baslangic": "2026-12-16T21:40:43.006484+00:00"
   }
 }
