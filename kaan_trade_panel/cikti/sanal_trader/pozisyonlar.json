@@ -21,17 +21,6 @@
     "stop_fiyat": 0.11566799999999999,
     "stop_baslangic": "2026-12-16T01:03:27.672368+00:00"
   },
-  "ZEC/USDT": {
-    "miktar": 0.009461506140719963,
-    "strateji": "SFP (likidite avi)",
-    "giris_fiyat": 632.58,
-    "giris_zamani": "2026-12-16T21:40:39.681909+00:00",
-    "maliyet": 1.1982301410403673,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 606.5748826726937,
-    "stop_baslangic": "2026-12-16T21:40:39.681909+00:00"
-  },
   "EDEN/USDT": {
     "miktar": 100.59846217501237,
     "strateji": "Major Trend Surucusu",
