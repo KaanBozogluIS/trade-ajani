@@ -9,16 +9,5 @@
     "kaldirac": 5.0,
     "stop_fiyat": 119.58024370841876,
     "stop_baslangic": "2026-12-15T04:57:52.780533+00:00"
-  },
-  "ARK/USDT": {
-    "miktar": 51.071830244516526,
-    "strateji": "Destek/Direnc kirilmasi",
-    "giris_fiyat": 0.1377,
-    "giris_zamani": "2026-12-16T01:03:27.672368+00:00",
-    "maliyet": 1.40792613106505,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 0.11566799999999999,
-    "stop_baslangic": "2026-12-16T01:03:27.672368+00:00"
   }
 }
