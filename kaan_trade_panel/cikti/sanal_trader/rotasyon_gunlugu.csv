@@ -11450,3 +11450,43 @@
 2026-12-22 19:12:16,CRCLB/USDT,RSI 20/50,16.87,[5.0x] RSI 20/50:+16.9% | Tepe/Dip (rejim uyarlanabilir):+0.0% | Hacim-Fiyat Uyumsuzlugu:+0.0% | Order Block:-8.2% | SMA trend 50:-13.0%
 2026-12-22 19:12:16,PAXG/USDT,RSI 30/60,28.88,[10.0x] RSI 30/60:+28.9% | Hacim-Fiyat Uyumsuzlugu:+7.2% | MA kesisme 50/200:+4.5% | RSI 20/50:+0.0% | Order Block:-6.4%
 2026-12-22 19:12:16,BANK/USDT,Kirilim-GeriCekilme-Toparlanma,174.96,[5.0x] Kirilim-GeriCekilme-Toparlanma:+175.0% | Hacim-Fiyat Uyumsuzlugu:+136.6% | Tepe/Dip (rejim uyarlanabilir):+72.1% | Order Block:+26.4% | Fair Value Gap:+24.9%
+2026-12-23 00:23:16,BTC/USDT,Order Block,5.78,[5.0x] Order Block:+5.8% | ATR kirilma:-0.8% | SFP (likidite avi):-4.2% | Hacim-Fiyat Uyumsuzlugu:-7.5% | Tepe/Dip (rejim uyarlanabilir):-22.0%
+2026-12-23 00:23:16,ETH/USDT,Hacim-Fiyat Uyumsuzlugu,18.13,[5.0x] Hacim-Fiyat Uyumsuzlugu:+18.1% | SFP (likidite avi):+4.5% | Tepe/Dip (rejim uyarlanabilir):-8.7% | Order Block:-11.6% | RSI 20/50:-16.2%
+2026-12-23 00:23:16,ZEC/USDT,SFP (likidite avi),459.42,[5.0x] SFP (likidite avi):+459.4% | RSI 30/60:+188.2% | Kirilim-GeriCekilme-Toparlanma:+1.7% | Order Block:+0.0% | Tepe/Dip (rejim uyarlanabilir):+0.0%
+2026-12-23 00:23:16,SOL/USDT,Kirilim-GeriCekilme-Toparlanma,33.28,[5.0x] Kirilim-GeriCekilme-Toparlanma:+33.3% | SFP (likidite avi):+15.8% | ATR kirilma:-1.2% | RSI 20/50:-7.3% | Order Block:-10.2%
+2026-12-23 00:23:16,XRP/USDT,SFP (likidite avi),15.09,[5.0x] SFP (likidite avi):+15.1% | Kirilim-GeriCekilme-Toparlanma:+11.6% | Order Block:+1.4% | Hacim-Fiyat Uyumsuzlugu:-18.6% | Donchian 20/10:-23.7%
+2026-12-23 00:23:16,BNB/USDT,SFP (likidite avi),28.52,[5.6x] SFP (likidite avi):+28.5% | Tepe/Dip (rejim uyarlanabilir):+0.0% | Order Block:-0.2% | Hacim-Fiyat Uyumsuzlugu:-11.1% | SMA trend 50:-30.0%
+2026-12-23 00:23:16,SOXLB/USDT,Kirilim-GeriCekilme-Toparlanma,76.96,[5.0x] Kirilim-GeriCekilme-Toparlanma:+77.0% | Hacim-Fiyat Uyumsuzlugu:+35.7% | RSI 20/50:+23.3% | Tepe/Dip (rejim uyarlanabilir):+20.1% | MACD:-0.3%
+2026-12-23 00:23:16,NEAR/USDT,RSI 20/50,19.66,[5.0x] RSI 20/50:+19.7% | SFP (likidite avi):+10.9% | RSI 30/60:+9.3% | Tepe/Dip (rejim uyarlanabilir):+0.0% | Hacim-Fiyat Uyumsuzlugu:+0.0%
+2026-12-23 00:23:16,NVDAB/USDT,MACD,190.87,[6.5x] MACD:+190.9% | Donchian 20/10:+88.4% | ATR kirilma:+43.2% | SFP (likidite avi):+34.5% | Donchian 55/20:+19.3%
+2026-12-23 00:23:16,HYPE/USDT,RSI 20/50,47.08,[5.0x] RSI 20/50:+47.1% | Tepe/Dip (rejim uyarlanabilir):+0.0% | Dusuk oynaklik:-1.5% | Hacim-Fiyat Uyumsuzlugu:-8.3% | MACD:-9.7%
+2026-12-23 00:23:16,HOME/USDT,SFP (likidite avi),544.58,[5.0x] SFP (likidite avi):+544.6% | ATR kirilma:+539.3% | MACD:+439.2% | MA kesisme 20/100:+284.5% | Donchian 20/10:+252.6%
+2026-12-23 00:23:16,DOGE/USDT,SFP (likidite avi),48.95,[5.0x] SFP (likidite avi):+48.9% | ATR kirilma:+42.3% | Kirilim-GeriCekilme-Toparlanma:+10.9% | Destek/Direnc kirilmasi:+5.2% | SMA trend 50:+3.6%
+2026-12-23 00:23:16,STRK/USDT,SFP (likidite avi),1752.19,[5.0x] SFP (likidite avi):+1752.2% | ATR kirilma:+575.0% | Donchian 20/10:+235.1% | SMA trend 50:+212.7% | MA kesisme 50/200:+149.6%
+2026-12-23 00:23:16,ENA/USDT,MACD,44.56,[5.0x] MACD:+44.6% | Hacim-Fiyat Uyumsuzlugu:+27.3% | RSI 30/60:+20.3% | ATR kirilma:+19.3% | Dusuk oynaklik:+18.8%
+2026-12-23 00:23:16,TRX/USDT,Major Trend Surucusu,51.81,[10.0x] Major Trend Surucusu:+51.8% | ATR kirilma:+37.4% | Momentum 180:+34.5% | SMA trend 100:+13.4% | SMA trend 200:+11.1%
+2026-12-23 00:23:16,ONDO/USDT,Donchian 20/10,0.08,[5.0x] Donchian 20/10:+0.1% | Hacim-Fiyat Uyumsuzlugu:-6.3% | SFP (likidite avi):-12.2% | Tepe/Dip (rejim uyarlanabilir):-13.4% | Major Trend Surucusu:-17.4%
+2026-12-23 00:23:16,PEPE/USDT,RSI 30/60,42.74,[5.0x] RSI 30/60:+42.7% | Destek/Direnc kirilmasi:+40.8% | Dusuk oynaklik:+28.8% | Hacim-Fiyat Uyumsuzlugu:+25.2% | SMA trend 50:-0.1%
+2026-12-23 00:23:16,WLD/USDT,Tepe/Dip (rejim uyarlanabilir),34.62,[5.0x] Tepe/Dip (rejim uyarlanabilir):+34.6% | SMA trend 200:+26.5% | SMA trend 50:+26.3% | Destek/Direnc kirilmasi:+17.9% | ATR kirilma:+1.6%
+2026-12-23 00:23:16,SNDKB/USDT,Destek/Direnc kirilmasi,80.34,[5.0x] Destek/Direnc kirilmasi:+80.3% | SFP (likidite avi):+58.1% | RSI 20/50:+29.6% | Tepe/Dip (rejim uyarlanabilir):+12.7% | SMA trend 200:+7.0%
+2026-12-23 00:23:16,ADA/USDT,Hacim-Fiyat Uyumsuzlugu,41.0,[5.0x] Hacim-Fiyat Uyumsuzlugu:+41.0% | Tepe/Dip (rejim uyarlanabilir):+40.5% | SFP (likidite avi):+8.2% | ATR kirilma:+6.6% | Kirilim-GeriCekilme-Toparlanma:+4.4%
+2026-12-23 00:23:16,ANTB/USDT,Momentum 90,391.44,[5.0x] Momentum 90:+391.4% | SMA trend 100:+306.0% | MA kesisme 50/200:+241.4% | SMA trend 50:+225.1% | Momentum 180:+204.0%
+2026-12-23 00:23:16,BMT/USDT,Fair Value Gap,405.85,[5.0x] Fair Value Gap:+405.8% | Major Trend Surucusu:+25.0% | Destek/Direnc kirilmasi:+20.5% | Hacim-Fiyat Uyumsuzlugu:+13.4% | Tepe/Dip (rejim uyarlanabilir):+5.9%
+2026-12-23 00:23:16,UNI/USDT,Hacim-Fiyat Uyumsuzlugu,12.82,[5.0x] Hacim-Fiyat Uyumsuzlugu:+12.8% | Order Block:+5.0% | ATR kirilma:+3.1% | Kirilim-GeriCekilme-Toparlanma:+2.1% | Tepe/Dip (rejim uyarlanabilir):+0.0%
+2026-12-23 00:23:16,SUI/USDT,RSI 20/50,33.22,[5.0x] RSI 20/50:+33.2% | Kirilim-GeriCekilme-Toparlanma:+16.6% | Hacim-Fiyat Uyumsuzlugu:+0.0% | ATR kirilma:-0.9% | Order Block:-4.0%
+2026-12-23 00:23:16,MIRA/USDT,MACD,287.07,[5.0x] MACD:+287.1% | SFP (likidite avi):+96.5% | Kirilim-GeriCekilme-Toparlanma:+65.0% | SMA trend 50:+35.4% | Dusuk oynaklik:+28.5%
+2026-12-23 00:23:16,LTC/USDT,SMA trend 200,49.36,[5.0x] SMA trend 200:+49.4% | SFP (likidite avi):+48.9% | MA kesisme 50/200:+47.7% | SMA trend 50:+31.3% | Dusuk oynaklik:+19.6%
+2026-12-23 00:23:16,INIT/USDT,Fair Value Gap,2212.42,[5.0x] Fair Value Gap:+2212.4% | SFP (likidite avi):+1389.9% | Momentum 180:+1172.7% | RSI 30/60:+665.1% | Dusuk oynaklik:+536.9%
+2026-12-23 00:23:16,MSTRB/USDT,ATR kirilma,38.05,[5.0x] ATR kirilma:+38.1% | Tepe/Dip (rejim uyarlanabilir):+15.6% | Hacim-Fiyat Uyumsuzlugu:+2.2% | Donchian 20/10:-3.4% | Kirilim-GeriCekilme-Toparlanma:-9.3%
+2026-12-23 00:23:16,TAO/USDT,SFP (likidite avi),32.67,[5.0x] SFP (likidite avi):+32.7% | Hacim-Fiyat Uyumsuzlugu:+23.7% | Order Block:+9.0% | RSI 30/60:+4.5% | Kirilim-GeriCekilme-Toparlanma:-12.2%
+2026-12-23 00:23:16,SOXSB/USDT,Kirilim-GeriCekilme-Toparlanma,19.38,[5.0x] Kirilim-GeriCekilme-Toparlanma:+19.4% | RSI 30/60:+19.1% | Major Trend Surucusu:+13.4% | Tepe/Dip (rejim uyarlanabilir):+1.6% | Hacim-Fiyat Uyumsuzlugu:+1.2%
+2026-12-23 00:23:16,LINK/USDT,SFP (likidite avi),10.44,[5.0x] SFP (likidite avi):+10.4% | Order Block:+9.5% | RSI 20/50:+3.9% | Kirilim-GeriCekilme-Toparlanma:-5.6% | RSI 30/60:-6.5%
+2026-12-23 00:23:16,XAUT/USDT,RSI 30/60,40.43,[10.0x] RSI 30/60:+40.4% | Kirilim-GeriCekilme-Toparlanma:+39.4% | MA kesisme 50/200:+22.0% | RSI 20/50:+0.0% | Dusuk oynaklik:-6.2%
+2026-12-23 00:23:16,ALGO/USDT,Destek/Direnc kirilmasi,269.38,[5.0x] Destek/Direnc kirilmasi:+269.4% | Dusuk oynaklik:+166.1% | Donchian 20/10:+151.5% | MA kesisme 50/200:+130.2% | SMA trend 50:+126.9%
+2026-12-23 00:23:16,PUMP/USDT,SMA trend 50,165.65,[5.0x] SMA trend 50:+165.6% | Destek/Direnc kirilmasi:+160.2% | Donchian 20/10:+53.7% | Dusuk oynaklik:+27.6% | SFP (likidite avi):+20.3%
+2026-12-23 00:23:16,AVAX/USDT,SFP (likidite avi),14.93,[5.0x] SFP (likidite avi):+14.9% | Order Block:+6.3% | Hacim-Fiyat Uyumsuzlugu:+3.6% | Destek/Direnc kirilmasi:-1.1% | ATR kirilma:-17.6%
+2026-12-23 00:23:16,MEME/USDT,Bollinger 20/2,684.72,[5.0x] Bollinger 20/2:+684.7% | RSI 30/60:+672.9% | Dusuk oynaklik:+48.1% | Hacim-Fiyat Uyumsuzlugu:+23.6% | MA kesisme 50/200:+20.5%
+2026-12-23 00:23:16,MUB/USDT,Destek/Direnc kirilmasi,91.29,[6.0x] Destek/Direnc kirilmasi:+91.3% | MA kesisme 50/200:+84.0% | SMA trend 50:+79.2% | SMA trend 200:+39.5% | Dusuk oynaklik:+28.9%
+2026-12-23 00:23:16,BCH/USDT,Kirilim-GeriCekilme-Toparlanma,25.77,[5.0x] Kirilim-GeriCekilme-Toparlanma:+25.8% | MACD:-2.9% | SFP (likidite avi):-7.3% | Destek/Direnc kirilmasi:-13.9% | RSI 20/50:-15.0%
+2026-12-23 00:23:16,CRCLB/USDT,RSI 20/50,4.56,[5.0x] RSI 20/50:+4.6% | Tepe/Dip (rejim uyarlanabilir):+0.0% | Hacim-Fiyat Uyumsuzlugu:+0.0% | Order Block:-11.5% | SMA trend 50:-13.9%
+2026-12-23 00:23:16,BANK/USDT,Hacim-Fiyat Uyumsuzlugu,312.53,[5.0x] Hacim-Fiyat Uyumsuzlugu:+312.5% | Kirilim-GeriCekilme-Toparlanma:+175.0% | Tepe/Dip (rejim uyarlanabilir):+161.9% | Fair Value Gap:+112.8% | Order Block:+26.4%
