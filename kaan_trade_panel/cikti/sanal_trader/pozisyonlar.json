@@ -32,50 +32,6 @@
     "stop_fiyat": 3547.2364833222855,
     "stop_baslangic": "2026-12-22T19:12:23.128748+00:00"
   },
-  "NVDAB/USDT": {
-    "miktar": 0.05813539815635016,
-    "strateji": "MACD",
-    "giris_fiyat": 135.98,
-    "giris_zamani": "2026-12-23T00:23:18.425800+00:00",
-    "maliyet": 1.219995485015678,
-    "yon": "LONG",
-    "kaldirac": 6.486224500908468,
-    "stop_fiyat": 133.46426839100087,
-    "stop_baslangic": "2026-12-23T00:23:18.425800+00:00"
-  },
-  "STRK/USDT": {
-    "miktar": 109.79476856819554,
-    "strateji": "SFP (likidite avi)",
-    "giris_fiyat": 0.05689,
-    "giris_zamani": "2026-12-23T00:23:19.089133+00:00",
-    "maliyet": 1.25049537214107,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 0.05274495314758593,
-    "stop_baslangic": "2026-12-23T00:23:19.089133+00:00"
-  },
-  "ENA/USDT": {
-    "miktar": 53.80258903229597,
-    "strateji": "MACD",
-    "giris_fiyat": 0.1219,
-    "giris_zamani": "2026-12-23T00:23:19.258642+00:00",
-    "maliyet": 1.3130201407481237,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 0.11688722388644855,
-    "stop_baslangic": "2026-12-23T00:23:19.258642+00:00"
-  },
-  "LTC/USDT": {
-    "miktar": 0.13299224592255576,
-    "strateji": "SMA trend 200",
-    "giris_fiyat": 42.53,
-    "giris_zamani": "2026-12-23T00:23:21.281683+00:00",
-    "maliyet": 1.132364408225485,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 41.31109196695565,
-    "stop_baslangic": "2026-12-23T00:23:21.281683+00:00"
-  },
   "MSTRB/USDT": {
     "miktar": 0.09357126563794885,
     "strateji": "ATR kirilma",
