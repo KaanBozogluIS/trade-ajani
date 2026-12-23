@@ -1,26 +1,4 @@
 {
-  "SOXSB/USDT": {
-    "miktar": 0.15257016845854252,
-    "strateji": "Major Trend Surucusu",
-    "giris_fiyat": 38.1,
-    "giris_zamani": "2026-12-22T19:12:20.433111+00:00",
-    "maliyet": 1.1637484320861802,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 36.247099340291555,
-    "stop_baslangic": "2026-12-22T19:12:20.433111+00:00"
-  },
-  "INTCB/USDT": {
-    "miktar": 0.10475983173285468,
-    "strateji": "RSI 30/60",
-    "giris_fiyat": 56.51,
-    "giris_zamani": "2026-12-22T19:12:22.282991+00:00",
-    "maliyet": 1.1851807990437673,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 53.37587321013569,
-    "stop_baslangic": "2026-12-22T19:12:22.282991+00:00"
-  },
   "PAXG/USDT": {
     "miktar": 0.003354428414455275,
     "strateji": "RSI 30/60",
