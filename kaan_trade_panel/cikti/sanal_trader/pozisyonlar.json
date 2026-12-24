@@ -10,17 +10,6 @@
     "stop_fiyat": 0.12533592240448485,
     "stop_baslangic": "2026-12-24T10:07:50.711505+00:00"
   },
-  "DOGE/USDT": {
-    "miktar": 130.82504937641093,
-    "strateji": "ATR kirilma",
-    "giris_fiyat": 0.05048,
-    "giris_zamani": "2026-12-24T10:07:51.147541+00:00",
-    "maliyet": 1.0107327018470011,
-    "yon": "LONG",
-    "kaldirac": 6.540462319654499,
-    "stop_fiyat": 0.04955382694006255,
-    "stop_baslangic": "2026-12-24T10:07:51.147541+00:00"
-  },
   "TRX/USDT": {
     "miktar": 35.61162360573733,
     "strateji": "Major Trend Surucusu",
@@ -42,17 +31,6 @@
     "kaldirac": 5.0,
     "stop_fiyat": 0.002861594900134134,
     "stop_baslangic": "2026-12-24T10:07:51.578501+00:00"
-  },
-  "WLD/USDT": {
-    "miktar": 19.453879915972948,
-    "strateji": "SMA trend 200",
-    "giris_fiyat": 0.2676,
-    "giris_zamani": "2026-12-24T10:07:51.689878+00:00",
-    "maliyet": 1.042213866969842,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 0.257684964026476,
-    "stop_baslangic": "2026-12-24T10:07:51.689878+00:00"
   },
   "ANTB/USDT": {
     "miktar": 0.033743210519219635,
