@@ -1,1 +1,90 @@
-{}
+{
+  "ENA/USDT": {
+    "miktar": 38.47125174320079,
+    "strateji": "Dusuk oynaklik",
+    "giris_fiyat": 0.1303,
+    "giris_zamani": "2026-12-24T10:07:50.711505+00:00",
+    "maliyet": 1.0035643848126252,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 0.12533592240448485,
+    "stop_baslangic": "2026-12-24T10:07:50.711505+00:00"
+  },
+  "DOGE/USDT": {
+    "miktar": 130.82504937641093,
+    "strateji": "ATR kirilma",
+    "giris_fiyat": 0.05048,
+    "giris_zamani": "2026-12-24T10:07:51.147541+00:00",
+    "maliyet": 1.0107327018470011,
+    "yon": "LONG",
+    "kaldirac": 6.540462319654499,
+    "stop_fiyat": 0.04955382694006255,
+    "stop_baslangic": "2026-12-24T10:07:51.147541+00:00"
+  },
+  "TRX/USDT": {
+    "miktar": 35.61162360573733,
+    "strateji": "Major Trend Surucusu",
+    "giris_fiyat": 0.2859,
+    "giris_zamani": "2026-12-24T10:07:51.260591+00:00",
+    "maliyet": 1.0191554743623927,
+    "yon": "LONG",
+    "kaldirac": 10.0,
+    "stop_fiyat": 0.2842873342199115,
+    "stop_baslangic": "2026-12-24T10:07:51.260591+00:00"
+  },
+  "PUMP/USDT": {
+    "miktar": 1722.4751793583098,
+    "strateji": "Destek/Direnc kirilmasi",
+    "giris_fiyat": 0.002985,
+    "giris_zamani": "2026-12-24T10:07:51.578501+00:00",
+    "maliyet": 1.029347029106017,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 0.002861594900134134,
+    "stop_baslangic": "2026-12-24T10:07:51.578501+00:00"
+  },
+  "WLD/USDT": {
+    "miktar": 19.453879915972948,
+    "strateji": "SMA trend 200",
+    "giris_fiyat": 0.2676,
+    "giris_zamani": "2026-12-24T10:07:51.689878+00:00",
+    "maliyet": 1.042213866969842,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 0.257684964026476,
+    "stop_baslangic": "2026-12-24T10:07:51.689878+00:00"
+  },
+  "ANTB/USDT": {
+    "miktar": 0.033743210519219635,
+    "strateji": "SMA trend 50",
+    "giris_fiyat": 156.85,
+    "giris_zamani": "2026-12-24T10:07:51.798101+00:00",
+    "maliyet": 1.059584098086006,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 153.08020476245414,
+    "stop_baslangic": "2026-12-24T10:07:51.798101+00:00"
+  },
+  "DIA/USDT": {
+    "miktar": 26.97632090595769,
+    "strateji": "Destek/Direnc kirilmasi",
+    "giris_fiyat": 0.2011,
+    "giris_zamani": "2026-12-24T10:07:51.906140+00:00",
+    "maliyet": 1.0860737005381564,
+    "yon": "LONG",
+    "kaldirac": 5.0,
+    "stop_fiyat": 0.168924,
+    "stop_baslangic": "2026-12-24T10:07:51.906140+00:00"
+  },
+  "LTC/USDT": {
+    "miktar": 0.1460698573967766,
+    "strateji": "MA kesisme 50/200",
+    "giris_fiyat": 42.56,
+    "giris_zamani": "2026-12-24T10:07:52.450833+00:00",
+    "maliyet": 1.140377385565064,
+    "yon": "LONG",
+    "kaldirac": 5.45692694862604,
+    "stop_fiyat": 41.62408862568961,
+    "stop_baslangic": "2026-12-24T10:07:52.450833+00:00"
+  }
+}
