@@ -729,3 +729,5 @@ tarih,islem,strateji,sembol,fiyat,miktar,tutar,ucret,kar_zarar,kar_zarar_yuzde,n
 2026-12-24 10:07:51,AL,SMA trend 50,ANTB/USDT,156.85,0.03374321,1.06,0.0053,,,2.29,8.64,sinyal,5.0
 2026-12-24 10:07:51,AL,Destek/Direnc kirilmasi,DIA/USDT,0.2011,26.97632091,1.09,0.0054,,,1.2,8.62,sinyal,5.0
 2026-12-24 10:07:52,AL,MA kesisme 50/200,LTC/USDT,42.56,0.14606986,1.14,0.0062,,,0.06,8.64,sinyal,5.457
+2026-12-24 17:40:37,SAT,MA kesisme 50/200,LTC/USDT,41.624089,0.14606986,0.99,0.0061,-0.15,-13.08,1.05,7.79,stop,5.457
+2026-12-24 17:40:38,SAT,Destek/Direnc kirilmasi,DIA/USDT,0.168924,26.97632091,0.21,0.0046,-0.88,-80.92,1.26,7.67,stop,5.0
