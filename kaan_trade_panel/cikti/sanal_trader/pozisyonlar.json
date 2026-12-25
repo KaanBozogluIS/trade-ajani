@@ -21,17 +21,6 @@
     "stop_fiyat": 0.2842873342199115,
     "stop_baslangic": "2026-12-24T10:07:51.260591+00:00"
   },
-  "PUMP/USDT": {
-    "miktar": 1722.4751793583098,
-    "strateji": "Destek/Direnc kirilmasi",
-    "giris_fiyat": 0.002985,
-    "giris_zamani": "2026-12-24T10:07:51.578501+00:00",
-    "maliyet": 1.029347029106017,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 0.002861594900134134,
-    "stop_baslangic": "2026-12-24T10:07:51.578501+00:00"
-  },
   "ANTB/USDT": {
     "miktar": 0.033743210519219635,
     "strateji": "SMA trend 50",
