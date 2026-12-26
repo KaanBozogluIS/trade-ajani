@@ -9,16 +9,5 @@
     "kaldirac": 5.0,
     "stop_fiyat": 0.12533592240448485,
     "stop_baslangic": "2026-12-24T10:07:50.711505+00:00"
-  },
-  "TRX/USDT": {
-    "miktar": 35.61162360573733,
-    "strateji": "Major Trend Surucusu",
-    "giris_fiyat": 0.2859,
-    "giris_zamani": "2026-12-24T10:07:51.260591+00:00",
-    "maliyet": 1.0191554743623927,
-    "yon": "LONG",
-    "kaldirac": 10.0,
-    "stop_fiyat": 0.2842873342199115,
-    "stop_baslangic": "2026-12-24T10:07:51.260591+00:00"
   }
 }
