@@ -20,16 +20,5 @@
     "kaldirac": 10.0,
     "stop_fiyat": 0.2842873342199115,
     "stop_baslangic": "2026-12-24T10:07:51.260591+00:00"
-  },
-  "ANTB/USDT": {
-    "miktar": 0.033743210519219635,
-    "strateji": "SMA trend 50",
-    "giris_fiyat": 156.85,
-    "giris_zamani": "2026-12-24T10:07:51.798101+00:00",
-    "maliyet": 1.059584098086006,
-    "yon": "LONG",
-    "kaldirac": 5.0,
-    "stop_fiyat": 153.08020476245414,
-    "stop_baslangic": "2026-12-24T10:07:51.798101+00:00"
   }
 }
