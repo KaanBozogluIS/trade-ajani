@@ -1,7 +1,7 @@
 {
   "pozisyon_stratejileri": {
     "BTC/USDT": "ATR kirilma",
-    "ETH/USDT": "Hacim-Fiyat Uyumsuzlugu",
+    "ETH/USDT": "RSI 20/50",
     "SOL/USDT": "Kirilim-GeriCekilme-Toparlanma",
     "ZEC/USDT": "SFP (likidite avi)",
     "XRP/USDT": "Kirilim-GeriCekilme-Toparlanma",
@@ -9,22 +9,25 @@
     "NEAR/USDT": "RSI 20/50",
     "STRK/USDT": "SFP (likidite avi)",
     "ENA/USDT": "Dusuk oynaklik",
-    "UNI/USDT": "Hacim-Fiyat Uyumsuzlugu",
-    "DOGE/USDT": "Hacim-Fiyat Uyumsuzlugu",
-    "TAO/USDT": "Order Block",
     "PUMP/USDT": "Destek/Direnc kirilmasi",
+    "DOGE/USDT": "Hacim-Fiyat Uyumsuzlugu",
+    "SOXLB/USDT": "Hacim-Fiyat Uyumsuzlugu",
+    "UNI/USDT": "Hacim-Fiyat Uyumsuzlugu",
+    "TAO/USDT": "Order Block",
     "HYPE/USDT": "RSI 20/50",
     "HOME/USDT": "MACD",
-    "LTC/USDT": "MA kesisme 50/200",
-    "SAHARA/USDT": "Tepe/Dip (rejim uyarlanabilir)",
-    "BIGTIME/USDT": "Bollinger 20/2",
     "ADA/USDT": "RSI 20/50",
-    "SOXLB/USDT": "MA kesisme 20/100",
-    "PEPE/USDT": "Hacim-Fiyat Uyumsuzlugu",
+    "LTC/USDT": "MA kesisme 50/200",
+    "SAHARA/USDT": "MA kesisme 20/100",
     "SUI/USDT": "RSI 20/50",
+    "PEPE/USDT": "Hacim-Fiyat Uyumsuzlugu",
     "TRX/USDT": "Major Trend Surucusu",
+    "NVDAB/USDT": "Kirilim-GeriCekilme-Toparlanma",
     "LINK/USDT": "Kirilim-GeriCekilme-Toparlanma",
-    "PROM/USDT": "Major Trend Surucusu"
+    "ZRO/USDT": "Kirilim-GeriCekilme-Toparlanma",
+    "XAUT/USDT": "Kirilim-GeriCekilme-Toparlanma",
+    "THE/USDT": "Hacim-Fiyat Uyumsuzlugu",
+    "WLD/USDT": "ATR kirilma"
   },
-  "son_rotasyon": "2026-12-27T23:43:35.334850+00:00"
+  "son_rotasyon": "2026-12-28T06:02:43.048937+00:00"
 }
